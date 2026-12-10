@@ -38,7 +38,11 @@ npm run dev
 
 공개 소스와 사이트는 **합성 데이터 전용**입니다. GitHub Pages workflow는 allowlist로 빌드한 `dist/`만 배포하고, 실제 운영 앱·API·선수 기록·Sheets·로그·브랜드 이미지 파일은 포함하지 않습니다. 공개 저장소 이력 전체를 공개하므로 실제 운영 프로젝트 경로의 파일을 이 저장소에 복사하지 않습니다.
 
-현재 공개 Pages URL과 배포 실행 결과는 첫 배포가 끝난 뒤 이 문서와 GitHub Actions의 실제 결과로 확인합니다. 공개 화면과 PNG의 브라우저 시각 검수는 운영자가 직접 진행해야 합니다. 배포 범위/보안 경계는 [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md), 합성 실행의 한계는 [`docs/PROJECT_EVIDENCE.md`](docs/PROJECT_EVIDENCE.md)에 기록합니다.
+사이트: <https://yoona980706-tech.github.io/agtactics-public-demo/>
+
+공개 소스: <https://github.com/yoona980706-tech/agtactics-public-demo>
+
+첫 Pages 배포는 2026-12-11 KST GitHub Actions 실행 [#48580567659](https://github.com/yoona980706-tech/agtactics-public-demo/actions/runs/48580567659)에서 테스트·스캔·빌드·배포가 모두 성공했습니다. 공개 HTTP/정적 파일 점검도 완료했습니다. 이는 자동 검증이며, 브라우저 화면과 PNG 시각 검수는 운영자가 직접 진행해야 합니다. 배포 범위/보안 경계는 [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md), 합성 실행의 한계는 [`docs/PROJECT_EVIDENCE.md`](docs/PROJECT_EVIDENCE.md)에 기록합니다.
 
 ## 라이선스
 

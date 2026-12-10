@@ -33,16 +33,19 @@
 - GitHub Pages 배포 대상은 빌드 스크립트가 허용한 정적 파일뿐입니다.
 - 브라우저 `localStorage`는 인증이나 동일 기기 내 사용자 격리가 아닙니다. 개인·실제 데이터를 입력하지 마세요.
 
-## 확인된 로컬 검증
+## 확인된 자동 검증 및 배포 증빙
 
-2026-12-11에 공개 데모 프로젝트에서 확인한 결과:
+2026-12-11 KST 공개 데모를 GitHub Pages에 최초 배포했습니다.
 
-- `npm test`: **10 tests, 10 pass, 0 fail**.
-- `npm run scan:public`: 소스 allowlist 및 배포 파일 검사가 통과해야 빌드가 진행됩니다. 공개 전 마지막 출력에서 파일 개수를 다시 확인합니다.
-- `npm run build`: allowlist 기반 정적 파일 8개를 `dist/`로 생성하고, 생성된 디렉터리에 소유 확인 마커를 두며, 허용되지 않은 기존 `dist/`는 덮어쓰지 않습니다.
-- HTML의 CSP meta policy에서 `connect-src 'none'`을 설정하며, 정적 앱에는 서버 API가 없습니다.
+- GitHub Actions 실행: [#48580567659](https://github.com/yoona980706-tech/agtactics-public-demo/actions/runs/48580567659), commit `7ac0229a9652e4eb5930fcb20c23001b77f70be9`, `success`.
+- CI `npm test`: **10 tests, 10 pass, 0 fail**.
+- CI 공개 스캔: 23개 source allowlist 통과; build 후 10개 배포 파일 검사 통과.
+- CI 정적 빌드: allowlist에 따른 정적 파일 8개 생성. 실제 서버·데이터 저장소·비밀값·브랜드 자산은 복사하지 않음.
+- GitHub Pages URL `https://yoona980706-tech.github.io/agtactics-public-demo/`: HTML HTTP 200, CSS 및 앱 모듈 HTTP 200.
+- `/api/state`: HTTP 404. 실제 운영 API를 제공하지 않음.
+- HTML CSP meta policy 및 HTTPS 강제 Pages 설정을 확인함.
 
-로컬 테스트 결과는 배포 완료·실제 브라우저 시각 QA·사용권 보증을 의미하지 않습니다. 운영자는 공개 페이지와 PNG 결과를 직접 확인한 후 실제 시연 사용 여부를 판단해야 합니다.
+이 자동 검증은 운영자 브라우저 화면·PNG 시각 검수, 실사용성 측정 또는 실제 Hermes agent 실행을 의미하지 않습니다. 운영자는 공개 페이지와 PNG 결과를 직접 확인한 후 실제 시연 사용 여부를 판단해야 합니다.
 
 ## 제한 및 다음 단계
 
