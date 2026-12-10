@@ -1,0 +1,23 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
+coverage/
+playwright-report/
+test-results/
+dist/
+*.xlsx
+*.xls
+*.csv
+*.jsonl
+*operations*.json
+*candidate*.json
+*analysis*.json
+*audit*.json
+*private*.json
+*raw*.json
+# Generated local workflow evidence is intentionally not publishable.
+docs/WORKFLOW_RUN_EVIDENCE.json

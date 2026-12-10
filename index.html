@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d12">
+  <meta name="description" content="합성 데이터로 기록·검증·4쿼터 라인업을 시험하는 AGTactics 브라우저 데모">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; object-src 'none'; base-uri 'self'">
+  <title>AGTactics — 공개 합성 데모</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="icon" href="data:,">
+  <script type="module" src="./src/public-app.mjs"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="AGTactics 홈"><span class="brand-icon"><b>AT</b></span><span class="brand-copy"><b>AGTACTICS</b><small>SYNTHETIC PUBLIC DEMO</small></span></a>
+      <div class="team-switch"><span class="team-mark">D</span><span><b>Demo FC</b><small>가상 팀 · 공개 데모</small></span><span class="chevron">⌄</span></div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="primary-nav" aria-label="주 메뉴">
+        <button class="nav-item active" data-page="dashboard"><span class="nav-icon">▦</span><span>종합 대시보드</span></button>
+        <button class="nav-item" data-page="players"><span class="nav-icon">♙</span><span>선수 분석</span></button>
+        <button class="nav-item" data-page="matches"><span class="nav-icon">◷</span><span>경기 기록 입력</span></button>
+        <button class="nav-item" data-page="rankings"><span class="nav-icon">↗</span><span>기록 순위</span></button>
+        <div class="nav-label nav-label-spaced">TACTICAL LAB</div>
+        <button class="nav-item" data-page="lineup"><span class="nav-icon">⌘</span><span>규칙 기반 라인업</span><span class="nav-badge">RULES</span></button>
+        <button class="nav-item" data-page="agent"><span class="nav-icon">⌁</span><span>AI 코치 안내</span><span class="nav-soon">미연결</span></button>
+        <div class="nav-label nav-label-spaced">MANAGEMENT</div>
+        <button class="nav-item" data-page="data"><span class="nav-icon">▤</span><span>로컬 데이터</span></button>
+        <button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span><span>개인정보 안내</span></button>
+      </nav>
+      <div class="sidebar-bottom"><div class="system-status"><i></i><span>LOCAL-ONLY DEMO</span></div><div class="profile"><div class="avatar">D</div><span><b>개인 브라우저 공간</b><small>저장 내용은 기기 밖으로 전송되지 않음</small></span></div></div>
+    </aside>
+    <div class="mobile-top"><button id="menu-toggle" aria-label="메뉴">☰</button><span class="mobile-brand">AG<span>TACTICS</span></span><span class="live-dot"></span></div>
+    <main class="main-area">
+      <header class="topbar"><div class="breadcrumbs"><span>Demo FC</span><b>/</b><strong id="page-crumb">종합 대시보드</strong></div><div class="top-actions"><span class="pill synthetic-pill">합성 데이터 · 브라우저 저장</span><button class="icon-btn" id="refresh" aria-label="새로고침">⟳</button></div></header>
+      <div id="notice" class="notice" hidden></div>
+      <section id="page-content" class="page-content" aria-live="polite"></section>
+      <footer class="app-footer"><span>AGTACTICS · 공개 합성 데이터 데모</span><span>RULE-BASED ENGINE · HUMAN REVIEW</span></footer>
+    </main>
+  </div>
+  <div class="mobile-dimmer"></div>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
